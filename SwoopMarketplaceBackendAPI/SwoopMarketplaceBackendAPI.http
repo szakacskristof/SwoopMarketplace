@@ -1,0 +1,6 @@
+@SwoopMarketplaceBackendAPI_HostAddress = http://localhost:5200
+
+GET {{SwoopMarketplaceBackendAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

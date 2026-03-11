@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SwoopMarketplace/SwoopMarketplace.csproj" />
+  <Project Path="SwoopMarketplaceBackendAPI/SwoopMarketplaceBackendAPI.csproj" />
+</Solution>
